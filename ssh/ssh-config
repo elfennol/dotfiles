@@ -1,3 +1,5 @@
+Host *
+  AddKeysToAgent yes
 Host example.fr
   Port 1234
   User my_user
