@@ -35,7 +35,7 @@ export STUDIO_PROPERTIES=~/studio.properties
 #export __GLX_VENDOR_LIBRARY_NAME=nvidia
 
 # Github token
-export GITHUB_TOKEN=
+#export GITHUB_TOKEN=
 
 # npm
 export PATH=~/.npm-global/bin:$PATH
