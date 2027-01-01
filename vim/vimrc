@@ -57,7 +57,8 @@ set number
 
 " this gives the <EOL> of the current buffer, which is
 " used for reading/writing the buffer from/to a file
-set fileformat=unix
+"set fileformat=unix
+set fileformats=unix,dos
 
 " display incomplete commands
 set showcmd
