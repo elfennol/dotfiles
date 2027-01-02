@@ -1,9 +1,6 @@
 -- Don't load the system-wide Vim files added by Arch
 vim.opt.runtimepath:remove({ '/usr/share/vim/vimfiles', '/usr/share/vim/vimfiles/after' })
 
--- Vim's old default theme
-vim.cmd.colorscheme('vim')
-
 -- Keep swap files and ShaDa in RAM
 local run = vim.env.XDG_RUNTIME_DIR
 if run then
