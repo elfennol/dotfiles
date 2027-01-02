@@ -26,3 +26,4 @@ vim.o.statusline = vim.o.statusline
 -- Space as the leader for all the shortcuts of my extension (must come before the mappings)
 vim.g.mapleader = ' '
 vim.keymap.set('n', '<leader>p', '<Plug>(Projects)')
+vim.keymap.set('n', '<leader>f', '<Plug>(FuzzyFiles)')
