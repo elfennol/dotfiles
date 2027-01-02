@@ -22,3 +22,7 @@ vim.opt.fileformats = { 'unix', 'dos' }
 -- Show the file encoding and format at the end of the status line
 vim.o.statusline = vim.o.statusline
   .. ' %{&fileencoding ==# "" ? &encoding : &fileencoding}%{&bomb ? " BOM" : ""} [%{&fileformat}]'
+
+-- Space as the leader for all the shortcuts of my extension (must come before the mappings)
+vim.g.mapleader = ' '
+vim.keymap.set('n', '<leader>p', '<Plug>(Projects)')
